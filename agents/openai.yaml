@@ -1,0 +1,6 @@
+interface:
+  display_name: "我是谁"
+  short_description: "挖日常场景、诊人生红点，再变成能用的 ChatGPT"
+  default_prompt: "用 $wo-shi-shui 开始：先诊断我的人生红点，再挖我学习工作生活里 ChatGPT 能接手的事，并告诉我该创造什么来靠近红点。"
+policy:
+  allow_implicit_invocation: true
