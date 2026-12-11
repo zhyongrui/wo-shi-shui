@@ -9,13 +9,13 @@
 
 对话里叫「我是谁」。安装用的文件夹名是 `wo-shi-shui`：Cursor、Claude Code、Codex 的 skill 标识只能用小写英文和连字符。三家用的是同一份 `SKILL.md`。
 
+官网：[woshishui.zhiwu.net.cn](https://woshishui.zhiwu.net.cn/)。把官网里的安装提示词发给 Agent，它会按 `install.json` 把 skill 装到个人 skills 目录，并在使用时自动检查更新。
+
 ## 安装
 
-这个仓库本身就是技能目录。放到 skills 目录时，文件夹名保持 `wo-shi-shui`。
+也可以把这个仓库放到 skills 目录，文件夹名保持 `wo-shi-shui`。
 
 ```bash
-git clone https://github.com/zhyongrui/wo-shi-shui.git
-cd wo-shi-shui
 mkdir -p ~/.cursor/skills ~/.claude/skills ~/.codex/skills
 ln -s "$(pwd)" ~/.cursor/skills/wo-shi-shui
 ln -s "$(pwd)" ~/.claude/skills/wo-shi-shui

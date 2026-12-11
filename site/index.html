@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7faf8">
+    <meta name="description" content="把我是谁装进你的 AI Agent。先诊断人生红点，再挖日常场景，变成 ChatGPT 今晚能用、能造的东西。">
+    <title>我是谁 · 先看清自己</title>
+    <link rel="stylesheet" href="/styles.css?v=wechat">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="我是谁首页">
+        <span>我是谁</span>
+      </a>
+      <span class="brand-slogan">先看清自己，再让 AI 帮上忙。</span>
+      <a class="repo-link" href="https://github.com/zhyongrui/wo-shi-shui" target="_blank" rel="noreferrer">项目仓库 <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <section class="install-section" aria-labelledby="page-title">
+        <div class="hero-top-grid">
+          <div class="hero-intro">
+            <div class="eyebrow"><span class="status-dot"></span> 知悟人生 skill · 我是谁</div>
+            <h1 id="page-title">我是谁<span>，找到 ChatGPT 能为你做的事。</span></h1>
+            <p class="intro">很多人有了 ChatGPT，还是不知道用它干什么。这个 skill 会先诊断你的人生红点，再挖学习、工作和生活里已经在发生的事，变成今晚能用的做法，以及该创造什么来靠近那个红点。把下面这句话发给你的 AI Agent，就能开始安装。</p>
+          </div>
+          <aside class="hero-aside">
+            <aside class="wechat-card" aria-labelledby="wechat-title">
+              <h2 id="wechat-title">微信联系开发者</h2>
+              <img src="/assets/developer-wechat.png" width="428" height="422" alt="Arie 的微信二维码">
+              <p>扫码添加 Arie，请备注「我是谁」</p>
+            </aside>
+          </aside>
+        </div>
+
+        <aside class="easygpt-callout" aria-label="对话额度补充方案">
+          <div>
+            <span class="easygpt-kicker">对话别停在这里</span>
+            <h2>额度不够，换个方式接着聊</h2>
+            <p>遇到额度用完或使用时间限制？前往 EasyGPT 下载应用，切换到 EasyGPT 额度，继续当前对话。</p>
+          </div>
+          <a class="easygpt-link" href="https://easygpt.com.cn/" target="_blank" rel="noopener noreferrer" aria-label="前往 EasyGPT 官网下载应用（新窗口打开）">前往 EasyGPT 下载 <span aria-hidden="true">↗</span></a>
+        </aside>
+
+        <div class="hero-action-grid">
+          <div class="install-column">
+            <div class="downloads-stat" aria-live="polite" aria-label="我是谁 skill 获取次数">
+              <span class="downloads-stat-label">已经陪伴大家获取</span>
+              <strong id="download-count" class="downloads-stat-value" title="成功获取次数；重复获取会重复计数" hidden></strong>
+              <span class="downloads-stat-suffix">次</span>
+            </div>
+            <p class="skill-version">当前最新版 <span id="skill-version">加载中</span></p>
+
+            <div class="prompt-label-row">
+              <label for="install-prompt">安装我是谁 skill</label>
+              <span class="prompt-hint">复制后发给你的 Agent</span>
+            </div>
+            <div class="prompt-box">
+              <textarea id="install-prompt" readonly spellcheck="false" aria-label="我是谁 skill 安装提示词">请按照 https://woshishui.zhiwu.net.cn/install.json 中的说明，为当前 Agent 安装我是谁 skill，并告诉我如何调用。</textarea>
+              <div class="prompt-actions">
+                <div class="prompt-resource">
+                  <a class="file-link" href="/skill/SKILL.md" target="_blank" rel="noreferrer">查看我是谁 skill 文件 <span aria-hidden="true">↗</span></a>
+                </div>
+                <button id="copy-button" class="copy-button" type="button">
+                  <svg class="copy-icon" viewBox="0 0 20 20" aria-hidden="true"><rect x="7" y="6" width="9" height="11" rx="1.5"></rect><path d="M13 6V4.5A1.5 1.5 0 0 0 11.5 3h-7A1.5 1.5 0 0 0 3 4.5v9A1.5 1.5 0 0 0 4.5 15H7"></path></svg>
+                  <span id="copy-label">复制提示词</span>
+                </button>
+              </div>
+            </div>
+            <p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>
+            <div class="next-step">
+              <span class="next-number">01</span>
+              <p><strong>安装并加载后</strong><br>对 Agent 说「开始」或「我不知道 ChatGPT 干什么」。</p>
+            </div>
+          </div>
+
+          <section class="contribute-section" aria-labelledby="contribute-title">
+            <div class="section-heading">
+              <span class="section-kicker">参与项目</span>
+              <h2 id="contribute-title">想一起完善我是谁 skill？</h2>
+              <p>把这句话发给你的 AI Agent，它会先阅读贡献指南，了解项目的协作流程。</p>
+            </div>
+            <div class="contribute-prompt">
+              <code id="contribute-prompt">请先阅读 https://github.com/zhyongrui/wo-shi-shui 的 CONTRIBUTING.md</code>
+              <button id="contribute-copy" class="copy-button" type="button" aria-label="复制贡献提示词">
+                <svg class="copy-icon" viewBox="0 0 20 20" aria-hidden="true"><rect x="7" y="6" width="9" height="11" rx="1.5"></rect><path d="M13 6V4.5A1.5 1.5 0 0 0 11.5 3h-7A1.5 1.5 0 0 0 3 4.5v9A1.5 1.5 0 0 0 4.5 15H7"></path></svg>
+                <span id="contribute-copy-label">复制提示词</span>
+              </button>
+            </div>
+            <p id="contribute-copy-status" class="copy-status" role="status" aria-live="polite"></p>
+          </section>
+        </div>
+      </section>
+
+      <section class="how-section" aria-labelledby="how-title">
+        <div class="section-heading">
+          <span class="section-kicker">装上之后</span>
+          <h2 id="how-title">先看清自己，再让 AI 做事</h2>
+        </div>
+        <ol class="steps-list">
+          <li><span class="step-index">1</span><div><h3>诊断人生红点</h3><p>用你自己的选择和画面，锁死几十年尺度上真正要逼近的那个点。</p></div></li>
+          <li><span class="step-index">2</span><div><h3>挖昨天的日子</h3><p>不问你想用 AI 干什么，问昨天卡在哪、哪条消息没回、哪份文件还开着。</p></div></li>
+          <li><span class="step-index">3</span><div><h3>给出能用、能造的东西</h3><p>今晚可粘贴的卡片，加上为靠近红点该创造的工具，而不是一份用法目录。</p></div></li>
+        </ol>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>知悟 · 我是谁</span>
+      <a href="https://github.com/zhyongrui/wo-shi-shui" target="_blank" rel="noreferrer">查看项目 <span aria-hidden="true">↗</span></a>
+    </footer>
+    <script>
+      const button = document.querySelector("#copy-button");
+      const prompt = document.querySelector("#install-prompt");
+      const label = document.querySelector("#copy-label");
+      const status = document.querySelector("#copy-status");
+      const version = document.querySelector("#skill-version");
+      const contributeCopy = document.querySelector("#contribute-copy");
+      const contributePrompt = document.querySelector("#contribute-prompt");
+      const contributeCopyLabel = document.querySelector("#contribute-copy-label");
+      const contributeCopyStatus = document.querySelector("#contribute-copy-status");
+      const downloadCount = document.querySelector("#download-count");
+      fetch("/api/download-count", { cache: "no-store" })
+        .then((response) => response.ok ? response.json() : Promise.reject())
+        .then(({ count }) => {
+          downloadCount.textContent = new Intl.NumberFormat("zh-CN").format(count);
+          downloadCount.hidden = false;
+        })
+        .catch(() => {});
+      fetch("/skill/version.json", { cache: "no-store" })
+        .then((response) => response.ok ? response.json() : Promise.reject())
+        .then(({ version: latest }) => { version.textContent = `v${latest}`; })
+        .catch(() => { version.textContent = "暂不可用"; });
+      button.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(prompt.value);
+          label.textContent = "已复制";
+          status.textContent = "提示词已复制，可以粘贴给你的 Agent。";
+        } catch {
+          prompt.focus();
+          prompt.select();
+          status.textContent = "浏览器未允许剪贴板访问。已选中提示词，请手动复制。";
+        }
+        window.setTimeout(() => { label.textContent = "复制提示词"; }, 2200);
+      });
+      contributeCopy.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(contributePrompt.textContent);
+          contributeCopyLabel.textContent = "已复制";
+          contributeCopyStatus.textContent = "提示词已复制，可以粘贴给你的 Agent。";
+        } catch {
+          const selection = window.getSelection();
+          const range = document.createRange();
+          range.selectNodeContents(contributePrompt);
+          selection.removeAllRanges();
+          selection.addRange(range);
+          contributeCopyStatus.textContent = "浏览器未允许剪贴板访问。已选中提示词，请手动复制。";
+        }
+        window.setTimeout(() => { contributeCopyLabel.textContent = "复制提示词"; }, 2200);
+      });
+    </script>
+  </body>
+</html>
